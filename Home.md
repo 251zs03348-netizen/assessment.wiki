@@ -4,5 +4,5 @@
 
 あなたの名前を入力して、診断するボタンを押してください。
 
-[こちらのリンクから遊べます。]
+[こちらのリンクから遊べます]
 (https://251zs03348-netizen.github.io/assessment/assessment.html)
